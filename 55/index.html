@@ -61,6 +61,14 @@
   .host{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center}
   .host img{width:220px;height:220px;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
   @media (max-width:640px){.host{grid-template-columns:1fr}.host img{width:160px;height:160px}}
+  figure{margin:0}
+  .hero-photo{margin-top:38px}
+  .hero-photo img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:center 30%;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);display:block}
+  figcaption{color:var(--muted);font-size:14px;margin-top:10px}
+  .proof-video{margin-top:30px}
+  .proof-video video{width:100%;border-radius:16px;border:1px solid var(--line);display:block;background:#000}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+  .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
   .contact-box{background:linear-gradient(120deg,rgba(237,63,154,.16),rgba(167,92,255,.16));border:1px solid var(--line);border-radius:18px;padding:34px;text-align:center}
   .contact-box h2{margin-bottom:8px}
   .contact-box p{color:var(--muted);margin:0 auto 22px;max-width:52ch}
@@ -87,6 +95,10 @@
       <a class="btn ghost" href="tel:+13044494733">Call (304) 449-4733</a>
     </div>
     <p class="proof-line"><strong>Now in residence:</strong> Century Village Deerfield Beach — recurring community nights, booked through the season.</p>
+    <figure class="hero-photo">
+      <img src="images/hero-packed-floor.jpg" alt="DJ Lancero smiling at his booth in front of a packed dance floor at a Century Village Deerfield Beach community night" />
+      <figcaption>Century Village Deerfield Beach — a Saturday community dance night</figcaption>
+    </figure>
   </div>
 </div>
 
@@ -134,6 +146,27 @@
       <p>"The best DJ that ever comes here."</p>
       <cite>— Heard from the floor at Century Village Deerfield Beach community nights</cite>
     </blockquote>
+    <figure class="proof-video">
+      <video controls preload="none" playsinline poster="images/community-night-poster.jpg">
+        <source src="images/community-night.mp4" type="video/mp4" />
+        Your browser does not support embedded video.
+      </video>
+      <figcaption>A birthday moment on the floor — Century Village Deerfield Beach, September 2026</figcaption>
+    </figure>
+    <div class="gallery">
+      <figure>
+        <img src="images/gallery-line-dance.jpg" alt="Residents line dancing in the Century Village Deerfield Beach ballroom, seen from the DJ booth" loading="lazy" />
+        <figcaption>Line dancing in the Deerfield Beach ballroom</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gallery-full-floor.jpg" alt="A full dance floor under blue light at a Century Village Deerfield Beach community dance" loading="lazy" />
+        <figcaption>A full floor at a Deerfield Beach community dance</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gallery-dance-night.jpg" alt="Residents dancing in formation at a community dance night in Deerfield Beach" loading="lazy" />
+        <figcaption>Community dance night — Deerfield Beach</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
